@@ -1,0 +1,123 @@
+{
+  "versions": [
+    {
+      "version": "v1.0.6",
+      "title": "Usira improvements",
+      "sections": [
+        {
+          "title": "Usira · Interface",
+          "changes": [
+            "Simplified the Build Output steps to make progress easier to follow.",
+            "Added drag-and-drop video uploads for quickly setting your background."
+          ]
+        },
+        {
+          "title": "Usira · Pack downloads",
+          "changes": [
+            "Fixed packs downloading with UUID filenames and no file extension."
+          ]
+        }
+      ]
+    },
+    {
+      "version": "v1.0.5",
+      "title": "Interface fixes",
+      "sections": [
+        {
+          "title": "Interface",
+          "changes": [
+            "Refactored the server Settings page.",
+            "Refactored the AFK page and fixed elements that were displaying incorrectly."
+          ]
+        }
+      ]
+    },
+    {
+      "version": "v1.0.4",
+      "title": "Party Mode beta",
+      "sections": [
+        {
+          "title": "Party Mode · Beta",
+          "changes": [
+            "Introduced Party Mode: earn coins together with other users on the platform.",
+            "Unlock higher coin rewards as the group reaches participation thresholds.",
+            "Spend your earnings on resources and upgrades in the store, or save them for later."
+          ]
+        }
+      ]
+    },
+    {
+      "version": "v1.0.3",
+      "title": "Usiru and live coin updates",
+      "sections": [
+        {
+          "title": "Usiru",
+          "changes": [
+            "Renamed UsirAHrzn to Usiru.",
+            "Added a preview panel when building extensions.",
+            "Added support for HorizonUI: Java Edition."
+          ]
+        },
+        {
+          "title": "Interface",
+          "changes": [
+            "Smoothed sidebar hover transitions.",
+            "Added live coin balance updates after resource purchases, AFK earnings, and coin transfers."
+          ]
+        },
+        {
+          "title": "Updater",
+          "changes": [
+            "Fixed the update dialog appearing every time the dashboard was opened."
+          ]
+        }
+      ]
+    },
+    {
+      "version": "v1.0.2",
+      "title": "Introducing UsirAHrzn",
+      "sections": [
+        {
+          "title": "UsirAHrzn",
+          "changes": [
+            "Introduced a service for building background extensions for Hans’ HorizonUI and NekoUI projects.",
+            "Added /mcpack for the pack dashboard and /mcpack/new for creating packs.",
+            "Added support for multiple build tasks.",
+            "Added support for HorizonUI v1.8.",
+            "Introduced a smooth, Telegram-inspired interface."
+          ]
+        },
+        {
+          "title": "Fixes",
+          "changes": [
+            "Fixed various bugs. Please report any remaining issues you find."
+          ]
+        }
+      ]
+    },
+    {
+      "version": "v1.0.1",
+      "title": "Bug fixes",
+      "sections": [
+        {
+          "title": "Fixes",
+          "changes": [
+            "Fixed various bugs."
+          ]
+        }
+      ]
+    },
+    {
+      "version": "v1.0.0",
+      "title": "Initial release",
+      "sections": [
+        {
+          "title": "Launch",
+          "changes": [
+            "Released the first version of the platform."
+          ]
+        }
+      ]
+    }
+  ]
+}
