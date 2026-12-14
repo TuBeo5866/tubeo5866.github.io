@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadContent</key>
+	<dict>
+		<key>URL</key>
+		<string>https://console.altare.gg/api/auth/ios-device/answer/mAgQhFYqjqY07Oro6kGPAWgCJfhdRtIaHMIt2WD3-W0</string>
+		<key>DeviceAttributes</key>
+		<array>
+			<string>UDID</string>
+			<string>PRODUCT</string>
+			<string>VERSION</string>
+		</array>
+		<key>Challenge</key>
+		<string>b460b4a6ff2332b906d21d038399732512ac23981be880163fd54c7991c27d2a</string>
+	</dict>
+	<key>PayloadOrganization</key>
+	<string>Altare</string>
+	<key>PayloadDisplayName</key>
+	<string>Altare iPhone check</string>
+	<key>PayloadDescription</key>
+	<string>One-time check that this is a real iPhone or iPad for your Altare account. Nothing stays installed.</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+	<key>PayloadUUID</key>
+	<string>FC7B0820-98FD-41DE-AD5A-8DDB7C84E1E3</string>
+	<key>PayloadIdentifier</key>
+	<string>gg.altare.device-check.FC7B0820-98FD-41DE-AD5A-8DDB7C84E1E3</string>
+	<key>PayloadType</key>
+	<string>Profile Service</string>
+</dict>
+</plist>
